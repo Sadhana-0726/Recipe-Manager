@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" type="image/png" href="FAMDINE.png" />
+
+  <title>FAMDINE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fascinate&family=Henny+Penny&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Home Section -->
+  <section id="home">
+    <img src="FAMDINE.png" alt="Recipe Manager Logo" class="logo" />
+
+    <h1>🍲 WELCOME TO FAMDINE</h1>
+    <p>Your personal place to collect and manage delicious recipes!</p>
+    <button id="startBtn">Let's Note Down a New Recipe😄</button>
+    <h2>Click Here⬆</h2>
+  </section>
+
+<!-- Main Content Section (Initially Hidden) -->
+<section id="mainContent" style="display: none;">
+  <!-- Form Section -->
+  <div id="formSection">
+    <h2>Add a New Recipe 📝</h2>
+    <form id="recipeForm">
+      <input type="text" id="title" placeholder="Recipe Title" required />
+      <input type="text" id="category" placeholder="Category" required />
+      <input type="text" id="ingredients" placeholder="Ingredients (comma separated)" required />
+      <textarea id="instructions" placeholder="Instructions" required></textarea>
+      <input type="text" id="cookingTime" placeholder="Cooking Time" required />
+      <input type="text" id="imageUrl" placeholder="Image URL (optional)" />
+      <button type="submit">Add Recipe</button>
+    </form>
+  </div>
+
+  <!-- Recipes Section -->
+  <div id="recipesSection"> 
+    <h2>📖 Your Recipes</h2>
+    <div id="recipesContainer"></div>
+  </div>
+</section>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
